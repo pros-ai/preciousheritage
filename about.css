@@ -1,0 +1,115 @@
+@font-face{
+    src: url(./fonts/Poppins/Poppins-Black.ttf);
+    font-family: sans-serif;
+}
+html{
+    font-size: 16px;
+    font-family: sans-serif;
+}
+#a{
+    padding-right: 3%;
+    font-weight: 700;
+    text-decoration: none;
+    color: #000;
+}
+#a:hover{
+    color: #b64f8f;
+    text-decoration: underline;
+}
+#nav{
+    float: right;
+}
+#abt1{
+    max-width: 80%;
+    vertical-align: middle;
+    padding-left: 5em;
+    padding-right: 5em;
+}
+h1{
+    font-weight: 700;
+    font-size: 40px;
+}
+#abt3{
+    float: right;
+    border-radius: 30px;
+}
+#abt4{
+    text-align: left;
+    padding-right: 30px;
+    max-width: 75%;
+}
+span{
+    padding-left: 35px;   
+    padding-right: 35px;
+    color: #fff;
+}
+#a1{
+    text-decoration: none;
+    color: #000;
+}
+#a1:hover{
+    color: #b64f8f;
+    text-decoration: underline;
+}
+main{
+    margin: 24px;
+}
+nav{
+    background-color: #b64f8f;
+    line-height: 3;
+}
+#abt5{
+    background-color: #6b4f66;
+    color: whitesmoke;
+    border-radius: 25px;
+    font-size: 16px;
+}
+h6{
+    color: #6b4f66;
+}
+/* Row to contain columns */
+.row1{
+    width: 100%;
+    padding-top: 50px;
+}
+
+/* Clearfix using ::after */
+.row1::after{
+    content: "";
+    display: table;
+    clear: both;
+}
+
+/* Column styling */
+.column1{
+    float: left;
+    width: 33.3%;
+    padding: 10px;
+    text-align: left;
+    box-sizing: border-box;
+}
+p{
+    color: #617781;
+    font-size: 15.6px;
+}
+.icofont-facebook::before{
+    content: "\ed37";
+}
+.top-socials{
+    color: #687781;
+    font-weight: 600;
+    font-size: 18px;
+}
+.icofont-twitter::before{
+    content: "\ed7a";
+}
+.top-socials i{
+    margin-right: 15px;
+}
+.icofonts-whatsapp::before{
+    content: "\ed86";
+}
+.icofont-instagram:before {
+    content: "\ed46";
+}
+

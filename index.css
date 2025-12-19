@@ -1,0 +1,132 @@
+@font-face{
+    src: url(./fonts/Poppins/Poppins-ExtraLight.ttf);
+    font-family: "poppins";
+}
+#a{
+    padding-right: 3%;
+    font-weight: 700;
+    text-decoration: none;
+    color: #000;
+}
+#a:hover{
+    color: #b64f8f;
+    text-decoration: underline;
+}
+html{
+    font-family: "poppins";
+}
+nav{
+    background-color: #b64f8f;
+    line-height: 3;
+}
+span{
+    color: #fff;
+    font-size: 15.6px !important; 
+    padding-left: 35px;   
+    padding-right: 35px;
+}
+#nav{
+    float: right;
+    font-weight: 0;
+}
+#nav2{
+    padding-bottom: 10px;
+    padding-top: 10px;
+}
+/* Row to contain columns */
+.row2{
+    width: 100%;
+}
+
+/* Clearfix using ::after */
+.row2::after{
+    content: "";
+    display: table;
+    clear: both;
+}
+
+/* Column styling */
+.column2{
+    float: left;
+    width: 33.3%;
+    padding: 10px;
+    text-align: left;
+    box-sizing: border-box;
+}
+/* Row to contain columns */
+.row, .row1{
+    width: 100%;
+}
+
+/* Clearfix using ::after */
+.row::after, .row1::after{
+    content: "";
+    display: table;
+    clear: both;
+}
+
+/* Column styling */
+.column, .column1{
+    float: left;
+    width: 50% !important;
+    padding: 10px;
+    text-align: left;
+    box-sizing: border-box;
+}
+
+p, footer{
+    color: #687781 !important;
+}
+h4{
+    color: #b64f8f;
+}
+body{
+    margin: 0;
+}
+.yellowkids{
+    border-radius: 35px;
+    padding-left: 15px;
+    max-width: 29.5em;
+    height: 30em;
+    float: left;
+    border-bottom-left-radius: 60px;
+    border-top-left-radius: 60px;
+    border-end-start-radius: 60px;
+    border-start-start-radius: 60px;
+}
+.btn{
+    background-color: #b64f8f !important;
+    color: #fff;
+    border-radius: 25px !important;
+    padding: 7.5px;
+    text-decoration: none;
+
+}
+.float{
+    float: right;
+    width: 48%;
+}
+.padding{
+    padding: 1em;
+    padding-bottom: 10px !important;
+}
+.icofont-facebook::before{
+    content: "\ed37";
+}
+.top-socials{
+    color: #687781;
+    font-weight: 600;
+    font-size: 18px;
+}
+.icofont-twitter::before{
+    content: "\ed7a";
+}
+.top-socials i{
+    margin-right: 15px;
+}
+.icofonts-whatsapp::before{
+    content: "\ed86";
+}
+.icofont-instagram:before {
+    content: "\ed46";
+}

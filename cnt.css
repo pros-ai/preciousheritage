@@ -1,0 +1,87 @@
+html{
+    line-height: 2.1428;
+}
+main{
+    max-width: 100%;
+    margin: 15px;
+    padding: 23px;
+    padding-right: 15px;
+}
+#a{
+    padding-right: 3%;
+}
+.btn{
+    border-radius: 25px;
+    background-color: #b64f8f;
+    color: #fff;
+}
+#nav2{
+    padding-bottom: 10px;
+    padding-top: 10px;
+}
+form, #c3{
+    float: left;
+}
+#c4, #c1{
+    text-align: right;
+    vertical-align: middle;
+}
+#c2{
+    text-align: center;
+}
+#c3, #c1{
+    width: 33%;
+}
+.form-control{
+    width: 20rem;
+    text-align: left;
+}
+nav{
+    background-color: #b64f8f;
+    line-height: 3;
+}
+span{
+    color: #fff;
+    padding-left: 35px;
+    padding-right: 35px;
+}
+#nav{
+    float: right;
+}
+a:hover{
+    color: #b64f8f;
+    text-decoration: underline;
+}
+header{
+    color: black;
+    font-weight: 900;
+}
+a{
+    text-decoration: none ;
+    color: black;
+}
+.row1{
+    width: 100%;
+}
+
+/* Clearfix using ::after */
+.row1::after{
+    content: "";
+    display: table;
+    clear: both;
+}
+
+/* Column styling */
+.column1{
+    float: left;
+    width: 33.3%;
+    padding: 10px;
+    text-align: left;
+    box-sizing: border-box;
+}
+#ft1{
+    color: #687781;
+}
+svg{
+    padding-right: 10px;
+}

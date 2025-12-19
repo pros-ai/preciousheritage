@@ -1,0 +1,90 @@
+html{
+    font-size: 15.6px;
+    font-family: sans-serif;
+}
+h5{
+    font-size: 15.6x;
+}
+#nur2{
+    float: right;
+}
+.row1{
+    width: 100%;
+}
+/* Clearfix using ::after */
+.row1::after{
+    content: "";
+    display: table;
+    clear: both;
+}
+/* Column styling */
+.column1{
+    float: left;
+    padding: 10px;
+    text-align: left;
+    width: 33.3%;
+    box-sizing: border-box;
+}
+.row{
+    width: 100%;
+}
+/* Clearfix using ::after */
+.row::after{
+    content: "";
+    display: table;
+    clear: both;
+}
+/* Column styling */
+.column{
+    float: left;
+    width: 50%;
+    padding: 15px;
+    text-align: left;
+    box-sizing: border-box;
+}
+li, footer, p{
+    color: #687781;
+}
+h4{
+    color: #000 !important;
+}
+#ft1{
+    font-size: 13px;
+    line-height: 1.4;
+}
+svg{
+    padding-right: 10px;
+}
+#a, #a1{
+    padding-right: 3%;
+    font-weight: 700;
+    text-decoration: none;
+    color: #000;
+}
+#a1{
+    padding-left: 4.5%;
+}
+#a:hover{
+    color: #b64f8f;
+    text-decoration: underline;
+}
+nav{
+    background-color: #b64f8f;
+    line-height: 3;
+}
+span{
+    color: #fff;
+    font-size: 15.6px !important; 
+    padding-left: 35px;   
+    padding-right: 35px;
+}
+#nav{
+    float: right;
+}
+#nav2{
+    padding-bottom: 10px;
+    padding-top: 10px;
+}
+body{
+    margin: 0;
+}
